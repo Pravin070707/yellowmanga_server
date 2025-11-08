@@ -7,7 +7,7 @@ const port = process.env.PORT || 5000;
 const app = express();
 
 
-mongoose.connect('mongodb://127.0.0.1:27017/Yell')
+mongoose.connect('mongodb+srv://pravin182196_db_user:pravin182196@cluster0.mwsbd5w.mongodb.net/?appName=Cluster0')
     .then(() => {
         console.log("Databases has been connected");
     })
